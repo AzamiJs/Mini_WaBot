@@ -41,4 +41,4 @@ apt install nodejs -y
 git clone https://github.com/AzamiJs/Mini_WaBot.git
 cd Mini_WaBot
 npm install
-node index.js
+npm start
