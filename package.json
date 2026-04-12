@@ -1,7 +1,7 @@
 {
-  "name": "lurus-wabot",
+  "name": "lurus-wabot@ts",
   "version": "1.0.0", 
-  "description": "wabot",
+  "description": "WhatsApp Bot written in simple and effective TypeScript, powered by Baileys",
   "type": "module",
   "main": "index.ts",
   "scripts": {
@@ -24,7 +24,7 @@
     "form-data": "^4.0.0",
     "fluent-ffmpeg": "^2.1.2",
     "fs": "^0.0.1-security",
-    "jimp": "^1.6.0",
+    "jimp": "^0.22.12",
     "lodash": "latest",
     "lurcloud": "^1.1.5",
     "moment-timezone": "^0.5.43",
